@@ -1,0 +1,171 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Star Sprint · Jumpfolk</title>
+<style>body{background:#191925;color:white;font:1rem system-ui;text-align:center;margin:0;min-height:100svh;display:grid;place-items:center}main{width:min(96vw,120vh,960px)}canvas{width:100%;border-radius:22px;touch-action:none;outline-offset:3px;cursor:pointer}button{font:inherit;background:#393946;color:white;border:0;padding:10px 14px;border-radius:22px;cursor:pointer;margin:.8em 2px 0}button[aria-pressed=true]{background:#ffda51;color:#231d22}</style></head>
+<body><main><canvas id="sprint" width="900" height="500" tabindex="0" role="application" aria-label="Star Sprint"></canvas><div class="switcher"><button data-runner="0">Zippli</button><button data-runner="1">Puddlum</button><button data-runner="2">Glimkit</button></div><p class="status" role="status"></p></main><script>
+// Jumpfolk Star Sprint v1. CC0-1.0. Edit speed, finish and object placement below.
+// Star Sprint, a self-contained Jumpfolk runner. All geometry is in a 900 × 500 world.
+function playSprint(host, players, start=0) {
+ const canvas=host.querySelector('canvas'), g=canvas.getContext('2d')
+ const live=host.querySelector('[role=status]'), buttons=host.querySelectorAll('[data-runner]')
+ const sheet=new Image(), W=900,H=500,ground=399,TAU=Math.PI*2
+ const {sin,cos,min,max}=Math
+ const abort=new AbortController(),signal=abort.signal
+ let who=start,state='ready',last=0,tick=0,x=0,y=0,vy=0,time=0,hearts=3,score=0,inv=0,boost=0,charged=true,won=false,raf=0,stop=false
+ let objects=[],dust=[]
+ const speed=274,finish=6330
+ function reset(index){
+   who=index
+   buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===who)))
+   x=y=vy=time=score=inv=boost=0
+   hearts=3;charged=true;won=false;state='loading';objects=[];dust=[]
+   sheet.onload=()=>{state='ready';setStatus()}
+   sheet.onerror=()=>{state='error';live.textContent='Couldn’t load the sprite. Select a player to retry.'}
+   sheet.src=players[who].sheet
+   // A clear runway, then eight sets of three stars curving above the rocks.
+   for(let i=0;i<8;i++){
+     let xx=700+742*i
+     for(let [dx,dy] of [[-128,100],[0,i%3===1?201:146],[128,99]])objects.push({x:xx+dx,y:dy,star:true})
+     objects.push({x:xx,y:22})
+     if(i%3===2)objects.push({x:xx+62,y:22})
+   }
+ }
+ function setStatus(){
+   let label=players[who].name+' · '+players[who].move
+   live.textContent=state==='ready'?'Tap or press Space to start. Tap again in the air for '+players[who].move.toLowerCase()+'.':state==='over'?(won?'Finished! ':'Try again. ')+score+' of 24 stars. Tap to replay.':label+' · '+score+' stars · '+hearts+' hearts'
+   canvas.setAttribute('aria-label','Star Sprint with '+label+'. '+live.textContent)
+   canvas.dataset.state=state
+ }
+ function sparks(cx,cy,color,count){
+   for(let i=0;i<count;i++){
+     let a=Math.random()*TAU,r=35+Math.random()*147
+     dust.push({x:cx,y:cy,vx:cos(a)*r,vy:sin(a)*r-64,t:.5,color})
+   }
+ }
+ function input(e){
+   if(e.type==='keydown'&&(e.code!=='Space'&&e.code!=='ArrowUp'||e.repeat||e.target.closest('button,a')&&e.code==='Space'))return
+   if(e.type==='pointerdown'&&e.button!==0)return
+   e.preventDefault();canvas.focus({preventScroll:true})
+   if(state==='over'){reset(who);return}
+   if(state==='ready'){state='playing';setStatus();return}
+   if(state!=='playing')return
+   if(y<=0){vy=640;y=.01;sparks(162,ground,'#fff',7);return}
+   if(!charged)return
+   charged=false
+   if(who===0){boost=.31;vy=80}
+   if(who===1){boost=.94;vy=max(vy,60)}
+   if(who===2){boost=.31;vy=550}
+   sparks(163,ground-y-29,'#fff3ad',14)
+ }
+ buttons.forEach((b,i)=>b.addEventListener('click',()=>{reset(i);canvas.focus({preventScroll:true})},{signal}))
+ canvas.addEventListener('pointerdown',input,{signal})
+ window.addEventListener('keydown',input,{signal})
+ function update(dt){
+   tick+=dt
+   for(let q of dust){q.x+=q.vx*dt;q.vy+=450*dt;q.y+=q.vy*dt;q.t-=dt}
+   dust=dust.filter(q=>q.t>0)
+   if(state!=='playing')return
+   time+=dt;x+=dt*(speed+(who===0&&boost>0?380:0));inv=max(0,inv-dt);boost=max(0,boost-dt)
+   vy-=1350*dt
+   if(boost>0&&who===1)vy=max(-65,vy)
+   if(boost>0&&who===0)vy=0
+   y+=vy*dt
+   if(y>292){y=292;vy=min(0,vy)}
+   if(y<=0){y=vy=0;charged=true;boost=0}
+   for(let q of objects){
+     if(q.done||Math.abs(q.x-x)>41)continue
+     if(q.star&&Math.abs(y+33-q.y)<59){
+       q.done=true;score++;sparks(q.x-x+167,ground-q.y,'#ffec69',11);setStatus()
+     }else if(!q.star&&y<34&&inv===0){
+       q.done=true
+       if(!(boost>0&&who===0)){inv=1.1;hearts--;setStatus()}
+       sparks(q.x-x+167,ground-q.y,'#ff6f53',14)
+     }
+   }
+   if(x>=finish||hearts<=0){
+     state='over';won=hearts>0
+     if(won)sparks(450,165,'#ffd848',50)
+     setStatus()
+   }
+ }
+ function color(c){g.fillStyle=c}
+ function circle(x,y,r,c,sy=r){g.beginPath();g.ellipse(x,y,r,sy,0,0,TAU);color(c);g.fill()}
+ function box(x,y,w,h,r,c){g.beginPath();g.roundRect(x,y,w,h,r);color(c);g.fill()}
+ function star(x,y,r){
+   g.beginPath()
+   for(let i=0;i<10;i++){
+     const a=i*TAU/10,p=i%2?r*.56:r
+     g.lineTo(x+sin(a)*p,y-cos(a)*p)
+   }
+   g.closePath();g.lineWidth=4;g.lineJoin='round';g.strokeStyle='#ef951e';g.stroke();color('#ffe758');g.fill()
+ }
+ function label(s,cx,cy,size,c='#20212d'){
+   g.font='800 '+size+'px "DM Sans", ui-rounded, system-ui, sans-serif';g.textAlign='center';color(c);g.fillText(s,cx,cy)
+ }
+ function draw(){
+   const sky=g.createLinearGradient(0,0,0,H)
+   sky.addColorStop(0,['#79c9fd','#78dbce','#9589ec'][who]);sky.addColorStop(.77,['#fff8db','#fff4c6','#ffd1d2'][who])
+   color(sky);g.fillRect(0,0,W,H)
+   circle(718,103,51,'#fff4b2')
+   if(who===2)circle(697,82,46,'#ad9aea')
+   for(let i=0;i<6;i++){
+     let a=((i*264+1311-x*.085-tick*7)%1320+1320)%1320-200,b=85+(i%3)*48
+     g.globalAlpha=.74
+     circle(a,b,74,'white',19);circle(a-23,b-13,30,'white');circle(a+14,b-21,36,'white')
+     g.globalAlpha=1
+   }
+   for(let j=0;j<2;j++)for(let i=0;i<7;i++){
+     let a=(i*237+1690-x*(.11+j*.14))%1659-243
+     const cols=[['#93d6d7','#63bfbf'],['#81d6ab','#45b29a'],['#af94d8','#8466b3']][who]
+     circle(a,412,189,cols[j],130-j*50+45*sin(i*2+j*3))
+   }
+   box(0,ground,900,122,0,who===2?'#604788':'#449b85')
+   box(0,ground,900,15,0,who===2?'#d0adff':'#c5ec75')
+   for(let i=-1;i<14;i++){
+     let a=i*80-x%80
+     circle(a,ground+15,40,who===2?'#d0adff':'#c5ec75',9)
+     box(a,ground+44+(i%2)*5,28,7,4,'#ffffff23')
+   }
+   for(let o of objects){
+     let xx=o.x-x+167,yy=ground-o.y
+     if(o.done||xx<-35||xx>935)continue
+     if(o.star){star(xx,yy+4*sin(xx*.03+tick*3),19);continue}
+     g.beginPath();g.moveTo(xx-26,ground);g.lineTo(xx-7,ground-43);g.quadraticCurveTo(xx,ground-59,xx+7,ground-43);g.lineTo(xx+26,ground);g.closePath()
+     color('#fe6351');g.fill();g.strokeStyle='#b63538';g.lineWidth=3;g.stroke()
+     circle(xx-5,ground-15,2.6,'#40202f',5);circle(xx+5,ground-15,2.6,'#40202f',5)
+   }
+   for(let q of dust){g.globalAlpha=min(1,q.t*3);circle(q.x,q.y,max(0,q.t*9),q.color);g.globalAlpha=1}
+   circle(167,ground+1,34-y*.058,'#22213636',7)
+   if(state!=='loading'&&state!=='error'){
+     const row=state==='ready'?0:state==='over'?won?4:3:inv>.76?3:boost>0?5:y>0?2:1
+     const frame=row===2?min(7,max(0,Math.floor((640-vy)/160))):Math.floor(tick*[5,12,12,14,9,12][row])%8
+     if(inv>0&&state==='playing')g.globalAlpha=.65+.28*cos(tick*17)
+     if(boost>0)for(let i=1;i<6;i++)circle(153-i*18,ground-y-30+sin(i*23+tick*8)*12,9-i,'#fff9bd')
+     g.drawImage(sheet,frame*200,row*200,200,200,107,ground-y-106.8,120,120)
+     g.globalAlpha=1
+   }
+   box(23,20,142,52,26,'#ffffffed');star(50,46,15);label(score+' / 24',108,54,23)
+   box(744,20,133,52,26,'#ffffffed')
+   for(let i=0;i<3;i++)label('♥',778+i*33,56,30,i<hearts?'#f45761':'#dbd9df')
+   box(192,42,525,9,5,'#ffffff82');box(192,42,min(525,max(9,525*x/finish)),9,5,'#232536')
+   if(state==='ready'||state==='over'||state==='loading'){
+     let ready=state==='ready'
+     box(229,118,442,187,34,'#ffffffef')
+     label(ready?'Star Sprint':state==='loading'?'Loading…':won?'You made it!':'Out of hearts',450,175,42)
+     label(ready?'Collect stars. Jump over the spikes.':state==='loading'?players[who].name:score+' of 24 stars',450,213,20)
+     box(314,237,272,47,25,'#21212b')
+     label(state==='over'?'Tap to try again':'Tap or press Space',450,268,20,'white')
+   }
+ }
+ function loop(now){
+   const dt=last?min(.05,(now-last)/1000):0;last=now
+   if(!document.hidden&&!stop){update(dt);draw()}
+   if(!stop)raf=requestAnimationFrame(loop)
+ }
+ reset(start);raf=requestAnimationFrame(loop)
+ return ()=>{stop=true;cancelAnimationFrame(raf);abort.abort();sheet.onload=sheet.onerror=null}
+}
+
+
+
+
+playSprint(document.querySelector("main"),[{"name":"Zippli","move":"Air dash","sheet":"skills/jumpfolk/assets/v1/zippli/sheet.png"},{"name":"Puddlum","move":"Bubble glide","sheet":"skills/jumpfolk/assets/v1/puddlum/sheet.png"},{"name":"Glimkit","move":"Double jump","sheet":"skills/jumpfolk/assets/v1/glimkit/sheet.png"}])
+</script></body></html>

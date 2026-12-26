@@ -14,6 +14,8 @@ Three 3D models, three transparent sprite sheets, six moves per character and a 
 
 ## Start from a game
 
+[Create a new game repository](https://github.com/micahstone20/jumpfolk/generate) from this template. Open index.html directly, or give that file to a coding agent. It loads the included artwork from disk. No install needed.
+
 Download [star-sprint.html](https://github.com/micahstone20/jumpfolk/releases/download/v1.0.0/star-sprint.html) and open it in a browser. Tap or press Space to start, jump, then trigger a special in midair. Edit the HTML to remix the game. No server or build required.
 
 ## Use a coding agent
