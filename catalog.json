@@ -26,13 +26,14 @@
         "racing",
         "platformer"
       ],
-      "manifest": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/character.json",
+      "manifest": "https://jumpfolk.newvideocreator.chatgpt.site/v1/zippli/character.json",
       "page": "https://jumpfolk.newvideocreator.chatgpt.site/zippli/",
       "zip": "https://jumpfolk.newvideocreator.chatgpt.site/v1/zippli.zip",
       "sha256": "4675f7b78b35ffbab8dccf802a456456597f75e80fbf35fec61b70cb59b5fbe1",
-      "model": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/model.glb",
-      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/sheet.png",
-      "portrait": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/portrait.webp"
+      "model": "https://jumpfolk.newvideocreator.chatgpt.site/v1/zippli/model.glb",
+      "sheet": "https://jumpfolk.newvideocreator.chatgpt.site/v1/zippli/sheet.png",
+      "portrait": "https://jumpfolk.newvideocreator.chatgpt.site/v1/zippli/portrait.webp",
+      "pinned_manifest": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/character.json"
     },
     {
       "id": "puddlum",
@@ -54,13 +55,14 @@
         "puzzle",
         "platformer"
       ],
-      "manifest": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/character.json",
+      "manifest": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/character.json",
       "page": "https://jumpfolk.newvideocreator.chatgpt.site/puddlum/",
       "zip": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum.zip",
       "sha256": "1cdc219abdbda6ae3fc2780fde588191eff17abc16e5a434f64d2bceac4dee5a",
-      "model": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/model.glb",
-      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/sheet.png",
-      "portrait": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/portrait.webp"
+      "model": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/model.glb",
+      "sheet": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/sheet.png",
+      "portrait": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/portrait.webp",
+      "pinned_manifest": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/character.json"
     },
     {
       "id": "glimkit",
@@ -82,13 +84,14 @@
         "adventure",
         "platformer"
       ],
-      "manifest": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/character.json",
+      "manifest": "https://jumpfolk.newvideocreator.chatgpt.site/v1/glimkit/character.json",
       "page": "https://jumpfolk.newvideocreator.chatgpt.site/glimkit/",
       "zip": "https://jumpfolk.newvideocreator.chatgpt.site/v1/glimkit.zip",
       "sha256": "698476edbfc8ceb9413862931acf1cc05ecef669ff2d13d8c58299a2f80a1e66",
-      "model": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/model.glb",
-      "sheet": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/sheet.png",
-      "portrait": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/portrait.webp"
+      "model": "https://jumpfolk.newvideocreator.chatgpt.site/v1/glimkit/model.glb",
+      "sheet": "https://jumpfolk.newvideocreator.chatgpt.site/v1/glimkit/sheet.png",
+      "portrait": "https://jumpfolk.newvideocreator.chatgpt.site/v1/glimkit/portrait.webp",
+      "pinned_manifest": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/character.json"
     }
   ]
 }

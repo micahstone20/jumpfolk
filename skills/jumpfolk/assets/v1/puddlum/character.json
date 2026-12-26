@@ -26,34 +26,40 @@
   "provenance": "AI-assisted procedural geometry and animation, rendered with Blender",
   "files": {
     "model.glb": {
-      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/model.glb",
+      "url": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/model.glb",
       "bytes": 563880,
-      "sha256": "789a7454d0ac0d59e0f1b5616691be2e7c7501bb2d9ed527075581ddba7da6ad"
+      "sha256": "789a7454d0ac0d59e0f1b5616691be2e7c7501bb2d9ed527075581ddba7da6ad",
+      "pinned_url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/model.glb"
     },
     "sheet.png": {
-      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/sheet.png",
+      "url": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/sheet.png",
       "bytes": 171514,
-      "sha256": "0c9e880a07ec9f027f2ceccd54989554c9fac9c8d772216692a528bda0e9384b"
+      "sha256": "0c9e880a07ec9f027f2ceccd54989554c9fac9c8d772216692a528bda0e9384b",
+      "pinned_url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/sheet.png"
     },
     "portrait.webp": {
-      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/portrait.webp",
+      "url": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/portrait.webp",
       "bytes": 54060,
-      "sha256": "213c89bb9f74f8679dc92cc7bf193eccaed3b476e07a9fa8b1599e3a766d4f54"
+      "sha256": "213c89bb9f74f8679dc92cc7bf193eccaed3b476e07a9fa8b1599e3a766d4f54",
+      "pinned_url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/portrait.webp"
     },
     "player.tscn": {
-      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/player.tscn",
+      "url": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/player.tscn",
       "bytes": 9550,
-      "sha256": "dea21abcf7037a5f29863121103a470bd799f2f6a5f8688e569dbdcd43e64210"
+      "sha256": "dea21abcf7037a5f29863121103a470bd799f2f6a5f8688e569dbdcd43e64210",
+      "pinned_url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/player.tscn"
     },
     "CC0.txt": {
-      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/CC0.txt",
+      "url": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/CC0.txt",
       "bytes": 7048,
-      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "pinned_url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/CC0.txt"
     },
     "README.md": {
-      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/README.md",
+      "url": "https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/README.md",
       "bytes": 2308,
-      "sha256": "c619c5704901743a3f084cba7e15307faf2fdeb559c3fa64a8da7f64a72c0841"
+      "sha256": "c619c5704901743a3f084cba7e15307faf2fdeb559c3fa64a8da7f64a72c0841",
+      "pinned_url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/README.md"
     }
   },
   "sprite": {

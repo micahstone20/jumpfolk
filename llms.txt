@@ -10,9 +10,9 @@
 
 ## Characters
 
-- [Zippli](https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/character.json) · rabbit · Air dash · runner, speed, bunny, delivery, racing, platformer
-- [Puddlum](https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/character.json) · frog · Bubble glide · cozy, float, glide, garden, puzzle, platformer
-- [Glimkit](https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/character.json) · cat · Double jump · cat, night, magic, jump, adventure, platformer
+- [Zippli](https://jumpfolk.newvideocreator.chatgpt.site/v1/zippli/character.json) · rabbit · Air dash · runner, speed, bunny, delivery, racing, platformer
+- [Puddlum](https://jumpfolk.newvideocreator.chatgpt.site/v1/puddlum/character.json) · frog · Bubble glide · cozy, float, glide, garden, puzzle, platformer
+- [Glimkit](https://jumpfolk.newvideocreator.chatgpt.site/v1/glimkit/character.json) · cat · Double jump · cat, night, magic, jump, adventure, platformer
 
 ## Integration
 
