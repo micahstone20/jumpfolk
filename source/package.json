@@ -1,0 +1,11 @@
+{
+  "name": "jumpfolk-source",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "dependencies": {
+    "three": "0.180.0",
+    "sharp": "0.34.5"
+  }
+}

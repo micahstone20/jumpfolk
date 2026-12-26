@@ -1,0 +1,42 @@
+name: Share your game
+description: Show the community a playable Jumpfolk remix.
+title: "[Game] "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Where can we play?
+      description: A public link to your game or a playable build. Please leave out private contact details and access tokens.
+    validations:
+      required: true
+  - type: checkboxes
+    id: cast
+    attributes:
+      label: Who is in the game?
+      options:
+        - label: Zippli
+        - label: Puddlum
+        - label: Glimkit
+  - type: textarea
+    id: premise
+    attributes:
+      label: What did you make?
+      description: What does your character do? Any engine or agent tips you want to share?
+  - type: dropdown
+    id: discovery
+    attributes:
+      label: Where did you find the characters?
+      options:
+        - A game or template
+        - A coding agent
+        - GitHub
+        - The Jumpfolk site
+        - A game asset marketplace
+        - A post or video
+        - Somewhere else
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Optional feature
+      options:
+        - label: Jumpfolk may link to my game using my public GitHub handle.

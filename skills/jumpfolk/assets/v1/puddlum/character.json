@@ -1,0 +1,127 @@
+{
+  "id": "puddlum",
+  "name": "Puddlum",
+  "title": "The rainkeeper",
+  "move": "Bubble glide",
+  "icon": "cloud",
+  "type": "frog",
+  "bio": "A little frog who collects rain.",
+  "story": "Puddlum keeps a spare storm in each pocket. When a garden dries up, one little pop brings the rain back.",
+  "description": "A mint green sprout frog in a yellow raincoat and matching rain boots.",
+  "ability": "Float on a bubble to slow your fall.",
+  "hook": "Glide from leaf to leaf and catch stray rain to bring a rooftop garden back to life.",
+  "tags": [
+    "cozy",
+    "float",
+    "glide",
+    "garden",
+    "puzzle",
+    "platformer"
+  ],
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "commercial_use": true,
+  "provenance": "AI-assisted procedural geometry and animation, rendered with Blender",
+  "files": {
+    "model.glb": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/model.glb",
+      "bytes": 563880,
+      "sha256": "789a7454d0ac0d59e0f1b5616691be2e7c7501bb2d9ed527075581ddba7da6ad"
+    },
+    "sheet.png": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/sheet.png",
+      "bytes": 171514,
+      "sha256": "0c9e880a07ec9f027f2ceccd54989554c9fac9c8d772216692a528bda0e9384b"
+    },
+    "portrait.webp": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/portrait.webp",
+      "bytes": 54060,
+      "sha256": "213c89bb9f74f8679dc92cc7bf193eccaed3b476e07a9fa8b1599e3a766d4f54"
+    },
+    "player.tscn": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/player.tscn",
+      "bytes": 9550,
+      "sha256": "dea21abcf7037a5f29863121103a470bd799f2f6a5f8688e569dbdcd43e64210"
+    },
+    "CC0.txt": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/CC0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/README.md",
+      "bytes": 2308,
+      "sha256": "c619c5704901743a3f084cba7e15307faf2fdeb559c3fa64a8da7f64a72c0841"
+    }
+  },
+  "sprite": {
+    "format": "PNG",
+    "width": 1600,
+    "height": 1200,
+    "rows": 6,
+    "columns": 8,
+    "cell": [
+      200,
+      200
+    ],
+    "anchor_px": [
+      100,
+      178
+    ],
+    "facing": "right",
+    "row_base": 0
+  },
+  "model": {
+    "format": "glTF 2.0 binary",
+    "up": "+Y",
+    "forward": "+Z",
+    "animation": "rigid node transforms",
+    "external_files": []
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "row": 1,
+      "frames": 8,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "name": "jump",
+      "row": 2,
+      "frames": 8,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "hurt",
+      "row": 3,
+      "frames": 8,
+      "fps": 14,
+      "loop": false
+    },
+    {
+      "name": "cheer",
+      "row": 4,
+      "frames": 8,
+      "fps": 9,
+      "loop": true
+    },
+    {
+      "name": "special",
+      "row": 5,
+      "frames": 8,
+      "fps": 12,
+      "loop": true
+    }
+  ]
+}

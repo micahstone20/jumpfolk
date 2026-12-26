@@ -1,0 +1,19 @@
+# Jumpfolk
+
+> Three CC0-1.0 game characters. No login, attribution or API key. Use commercially, edit, rename or redistribute. Download files locally.
+
+- [Catalog](https://jumpfolk.newvideocreator.chatgpt.site/catalog.json) includes per-character manifests, direct URLs and ZIP checksums.
+- [All characters and a standalone game](https://jumpfolk.newvideocreator.chatgpt.site/v1/jumpfolk.zip)
+- [Agent skill](https://github.com/micahstone20/jumpfolk/tree/main/skills/jumpfolk) bundles the assets for offline use.
+- [Source](https://github.com/micahstone20/jumpfolk) includes the model generator.
+- [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+
+## Characters
+
+- [Zippli](https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/character.json) · rabbit · Air dash · runner, speed, bunny, delivery, racing, platformer
+- [Puddlum](https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/puddlum/character.json) · frog · Bubble glide · cozy, float, glide, garden, puzzle, platformer
+- [Glimkit](https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/character.json) · cat · Double jump · cat, night, magic, jump, adventure, platformer
+
+## Integration
+
+Each manifest maps model.glb, sheet.png, player.tscn and portrait.webp to pinned URLs, byte lengths and SHA-256 digests. Use character.json for frame timing. All models use Y up and face +Z. Each 2D cell is 200 × 200 with a bottom-center foot point at (100,178). The sheets face right. Flip for left. Names of the six clips are idle, run, jump, hurt, cheer and special.

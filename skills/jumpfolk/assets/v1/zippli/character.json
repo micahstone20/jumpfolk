@@ -1,0 +1,127 @@
+{
+  "id": "zippli",
+  "name": "Zippli",
+  "title": "The courier",
+  "move": "Air dash",
+  "icon": "bolt",
+  "type": "rabbit",
+  "bio": "A courier who races the wind.",
+  "story": "The last letter in Zippli’s bag is addressed to tomorrow. Every morning it comes back unopened.",
+  "description": "A white rabbit with a flying red scarf, red sneakers and a tiny envelope bag.",
+  "ability": "Dash through the air once per jump.",
+  "hook": "Start a rooftop delivery route. Deliver three letters before the last light goes out.",
+  "tags": [
+    "runner",
+    "speed",
+    "bunny",
+    "delivery",
+    "racing",
+    "platformer"
+  ],
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "commercial_use": true,
+  "provenance": "AI-assisted procedural geometry and animation, rendered with Blender",
+  "files": {
+    "model.glb": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/model.glb",
+      "bytes": 586608,
+      "sha256": "528fb8347d14b32abc3fb874c78502d7caa4219752c80a978bef71fe6bf2057e"
+    },
+    "sheet.png": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/sheet.png",
+      "bytes": 226686,
+      "sha256": "da7f928db36bf761af76b9ae9bb0ac36392fda6a106d4bff485bc0dc1839ed63"
+    },
+    "portrait.webp": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/portrait.webp",
+      "bytes": 49590,
+      "sha256": "c645db0da16bbaa45ae5d97dd316bcfeeca8f440a17fa0e5ab46678883eb29b1"
+    },
+    "player.tscn": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/player.tscn",
+      "bytes": 9549,
+      "sha256": "99df40d39a3aab9b0e12820d58d1273cd2c09463d9912b1fe67c5a5f26ede285"
+    },
+    "CC0.txt": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/CC0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/zippli/README.md",
+      "bytes": 2301,
+      "sha256": "4c30f6ebc4be6340acb19e675c87851b210075bac8ca62b764eb97ac256c3c03"
+    }
+  },
+  "sprite": {
+    "format": "PNG",
+    "width": 1600,
+    "height": 1200,
+    "rows": 6,
+    "columns": 8,
+    "cell": [
+      200,
+      200
+    ],
+    "anchor_px": [
+      100,
+      178
+    ],
+    "facing": "right",
+    "row_base": 0
+  },
+  "model": {
+    "format": "glTF 2.0 binary",
+    "up": "+Y",
+    "forward": "+Z",
+    "animation": "rigid node transforms",
+    "external_files": []
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "row": 1,
+      "frames": 8,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "name": "jump",
+      "row": 2,
+      "frames": 8,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "hurt",
+      "row": 3,
+      "frames": 8,
+      "fps": 14,
+      "loop": false
+    },
+    {
+      "name": "cheer",
+      "row": 4,
+      "frames": 8,
+      "fps": 9,
+      "loop": true
+    },
+    {
+      "name": "special",
+      "row": 5,
+      "frames": 8,
+      "fps": 12,
+      "loop": true
+    }
+  ]
+}

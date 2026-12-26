@@ -1,0 +1,127 @@
+{
+  "id": "glimkit",
+  "name": "Glimkit",
+  "title": "The star thief",
+  "move": "Double jump",
+  "icon": "star",
+  "type": "cat",
+  "bio": "A night cat with a stolen star.",
+  "story": "Glimkit stole a star to use as a night-light. Now the whole sky is looking for it.",
+  "description": "An ink purple cat with little fangs, a violet cape and a golden star at the end of its tail.",
+  "ability": "Jump a second time in midair.",
+  "hook": "Climb a moonlit bell tower to put a missing star back in the sky before dawn.",
+  "tags": [
+    "cat",
+    "night",
+    "magic",
+    "jump",
+    "adventure",
+    "platformer"
+  ],
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution_required": false,
+  "commercial_use": true,
+  "provenance": "AI-assisted procedural geometry and animation, rendered with Blender",
+  "files": {
+    "model.glb": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/model.glb",
+      "bytes": 497848,
+      "sha256": "8650dce2088521cfad128a402e688f282c5c9d68a617a603b423c52cc2508c03"
+    },
+    "sheet.png": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/sheet.png",
+      "bytes": 224434,
+      "sha256": "62f8be6d59d2ca83f8e586ca07ef3d62463b07c5593df4280c3d22074978ef40"
+    },
+    "portrait.webp": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/portrait.webp",
+      "bytes": 54562,
+      "sha256": "7850118fa1f826d39f754627fd383c046eedcfd8ba191da1efe48163c15d64d1"
+    },
+    "player.tscn": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/player.tscn",
+      "bytes": 9550,
+      "sha256": "88af03d3f822d86e18f902a798fd3026d29dcec5d754a5b051cba3d289329e4b"
+    },
+    "CC0.txt": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/CC0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/micahstone20/jumpfolk/v1.0.0/skills/jumpfolk/assets/v1/glimkit/README.md",
+      "bytes": 2293,
+      "sha256": "bb156c02f4ee1ae38f401e6a02621d8a3d30258678a80a9d27d4929d9fb6cde0"
+    }
+  },
+  "sprite": {
+    "format": "PNG",
+    "width": 1600,
+    "height": 1200,
+    "rows": 6,
+    "columns": 8,
+    "cell": [
+      200,
+      200
+    ],
+    "anchor_px": [
+      100,
+      178
+    ],
+    "facing": "right",
+    "row_base": 0
+  },
+  "model": {
+    "format": "glTF 2.0 binary",
+    "up": "+Y",
+    "forward": "+Z",
+    "animation": "rigid node transforms",
+    "external_files": []
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "frames": 8,
+      "fps": 5,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "row": 1,
+      "frames": 8,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "name": "jump",
+      "row": 2,
+      "frames": 8,
+      "fps": 12,
+      "loop": false
+    },
+    {
+      "name": "hurt",
+      "row": 3,
+      "frames": 8,
+      "fps": 14,
+      "loop": false
+    },
+    {
+      "name": "cheer",
+      "row": 4,
+      "frames": 8,
+      "fps": 9,
+      "loop": true
+    },
+    {
+      "name": "special",
+      "row": 5,
+      "frames": 8,
+      "fps": 12,
+      "loop": true
+    }
+  ]
+}

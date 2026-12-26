@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jumpfolk"
+  short_description: "Add animated CC0 characters to 2D and 3D games"
+  default_prompt: "Use $jumpfolk to add an animated character to this game."
