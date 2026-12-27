@@ -2,6 +2,8 @@
 
 **[Play Star Sprint](https://jumpfolk.newvideocreator.chatgpt.site/?play=zippli)** · [Character browser](https://jumpfolk.newvideocreator.chatgpt.site/) · [Get the complete pack](https://github.com/micahstone20/jumpfolk/releases/download/v1.0.0/jumpfolk.zip) · [JSON catalog](./catalog.json)
 
+**Make your own character** in [Jumpfolk Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/). Export editable source and sprites, opt into CC0, or [use your design in your own game](https://jumpfolk-studio.newvideocreator.chatgpt.site/#mine). The [developer template and agent skill](https://github.com/micahstone20/jumpfolk-player) use a separate portable character format.
+
 [![Zippli, Puddlum and Glimkit running and using their abilities](./jumpfolk.gif)](https://jumpfolk.newvideocreator.chatgpt.site/)
 
 Three 3D models, three transparent sprite sheets, six moves per character and a tiny game to remix. **CC0 1.0.** Commercial games, changes, redistribution and toys are welcome. No credit required.

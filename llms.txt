@@ -2,6 +2,8 @@
 
 > Three CC0-1.0 game characters. No login, attribution or API key. Use commercially, edit, rename or redistribute. Download files locally.
 
+For the character designer and portable jumpfolk/1 format use [Studio](https://jumpfolk-studio.newvideocreator.chatgpt.site/), [its integration guide](https://jumpfolk-studio.newvideocreator.chatgpt.site/llms.txt) or [the jumpfolk-player agent skill](https://github.com/micahstone20/jumpfolk-player). This model library has its own format.
+
 - [Catalog](https://jumpfolk.newvideocreator.chatgpt.site/catalog.json) includes per-character manifests, direct URLs and ZIP checksums.
 - [All characters and a standalone game](https://jumpfolk.newvideocreator.chatgpt.site/v1/jumpfolk.zip)
 - [Agent skill](https://github.com/micahstone20/jumpfolk/tree/main/skills/jumpfolk) bundles the assets for offline use.
